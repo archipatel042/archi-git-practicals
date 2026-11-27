@@ -1,3 +1,2 @@
 Practical 13: Resolved clean version
 Practical 17: Unstaged check
-Practical 19: Commit to revert
